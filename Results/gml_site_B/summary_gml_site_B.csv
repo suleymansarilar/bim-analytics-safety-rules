@@ -1,0 +1,9 @@
+group,key,count,total_area_m2
+type,bathroom,12,64.70
+type,corridor,13,104.04
+type,elevator,3,15.63
+type,livingroom,12,188.58
+type,room,23,212.75
+type,stair,4,51.19
+type,unknown,2,4.64
+level,unknown,69,641.53

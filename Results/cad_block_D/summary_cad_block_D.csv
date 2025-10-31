@@ -1,0 +1,6 @@
+group,key,count,total_area_m2
+type,corridor,4,2.74
+type,livingroom,4,10.26
+type,room,12,9.30
+type,unknown,65,85.67
+level,L2,85,107.96

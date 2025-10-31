@@ -1,0 +1,246 @@
+room_id,level,name,type,area_m2,height_m,volume_m3,floor_z,ceiling_z,type_inferred,type_final,name_normalized
+DXF_0001,L2,YATAK ODASI,room,1.122,2.700,,,,,room,yatak odasi
+DXF_0002,L2,2.46 m²,unknown,0.279,2.700,,,,,unknown,2.46 m2
+DXF_0003,L2,6.38 m²,unknown,4.627,2.700,,,,,unknown,6.38 m2
+DXF_0004,L2,B.M,unknown,0.081,2.700,,,,,unknown,b.m
+DXF_0005,L2,SALON+MUTFAK,livingroom,2.564,2.700,,,,livingroom,livingroom,salon+mutfak
+DXF_0006,L2,B.D,unknown,0.181,2.700,,,,,unknown,b.d
+DXF_0007,L2,,unknown,1.172,2.700,,,,,unknown,
+DXF_0008,L2,vestiyer,unknown,1.361,2.700,,,,,unknown,vestiyer
+DXF_0009,L2,B.M,unknown,2.123,2.700,,,,,unknown,b.m
+DXF_0010,L2,YATAK ODASI,room,0.608,2.700,,,,,room,yatak odasi
+DXF_0011,L2,7.95 m²,unknown,0.160,2.700,,,,,unknown,7.95 m2
+DXF_0012,L2,,unknown,1.320,2.700,,,,,unknown,
+DXF_0013,L2,KİLER,unknown,2.040,2.700,,,,,unknown,kiler
+DXF_0014,L2,KİLER,unknown,2.041,2.700,,,,,unknown,kiler
+DXF_0015,L2,Ç.M,unknown,1.755,2.700,,,,,unknown,c.m
+DXF_0016,L2,YATAK ODASI,room,0.594,2.700,,,,,room,yatak odasi
+DXF_0017,L2,7.94 m²,unknown,1.479,2.700,,,,,unknown,7.94 m2
+DXF_0018,L2,H.B,unknown,0.293,2.700,,,,,unknown,h.b
+DXF_0019,L2,7 CM DİLATASYON DERZİ,unknown,1.163,2.700,,,,,unknown,7 cm dilatasyon derzi
+DXF_0020,L2,2.46 m²,unknown,0.756,2.700,,,,,unknown,2.46 m2
+DXF_0021,L2,KAT HOLÜ,corridor,0.684,2.700,,,,,corridor,kat holu
+DXF_0022,L2,YATAK ODASI,room,1.122,2.700,,,,,room,yatak odasi
+DXF_0023,L2,2.46 m²,unknown,0.279,2.700,,,,,unknown,2.46 m2
+DXF_0024,L2,6.38 m²,unknown,4.627,2.700,,,,,unknown,6.38 m2
+DXF_0025,L2,B.M,unknown,0.081,2.700,,,,,unknown,b.m
+DXF_0026,L2,SALON+MUTFAK,livingroom,2.564,2.700,,,,livingroom,livingroom,salon+mutfak
+DXF_0027,L2,B.D,unknown,0.181,2.700,,,,,unknown,b.d
+DXF_0028,L2,,unknown,1.172,2.700,,,,,unknown,
+DXF_0029,L2,vestiyer,unknown,1.361,2.700,,,,,unknown,vestiyer
+DXF_0030,L2,B.M,unknown,2.123,2.700,,,,,unknown,b.m
+DXF_0031,L2,Duvar: plastik boya,unknown,2.348,2.700,,,,,unknown,duvar: plastik boya
+DXF_0032,L2,YATAK ODASI,room,0.608,2.700,,,,,room,yatak odasi
+DXF_0033,L2,7.95 m²,unknown,0.160,2.700,,,,,unknown,7.95 m2
+DXF_0034,L2,,unknown,1.320,2.700,,,,,unknown,
+DXF_0035,L2,KİLER,unknown,2.040,2.700,,,,,unknown,kiler
+DXF_0036,L2,KİLER,unknown,2.041,2.700,,,,,unknown,kiler
+DXF_0037,L2,Ç.M,unknown,1.755,2.700,,,,,unknown,c.m
+DXF_0038,L2,YATAK ODASI,room,0.594,2.700,,,,,room,yatak odasi
+DXF_0039,L2,7.94 m²,unknown,1.479,2.700,,,,,unknown,7.94 m2
+DXF_0040,L2,H.B,unknown,0.293,2.700,,,,,unknown,h.b
+DXF_0041,L2,7 CM DİLATASYON DERZİ,unknown,1.163,2.700,,,,,unknown,7 cm dilatasyon derzi
+DXF_0042,L2,2.46 m²,unknown,0.756,2.700,,,,,unknown,2.46 m2
+DXF_0043,L2,KAT HOLÜ,corridor,0.684,2.700,,,,,corridor,kat holu
+DXF_0044,L2,YATAK ODASI,room,1.122,2.700,,,,,room,yatak odasi
+DXF_0045,L2,2.46 m²,unknown,0.279,2.700,,,,,unknown,2.46 m2
+DXF_0046,L2,6.38 m²,unknown,4.627,2.700,,,,,unknown,6.38 m2
+DXF_0047,L2,B.M,unknown,0.081,2.700,,,,,unknown,b.m
+DXF_0048,L2,SALON+MUTFAK,livingroom,2.564,2.700,,,,livingroom,livingroom,salon+mutfak
+DXF_0049,L2,B.D,unknown,0.181,2.700,,,,,unknown,b.d
+DXF_0050,L2,,unknown,1.172,2.700,,,,,unknown,
+DXF_0051,L2,vestiyer,unknown,1.361,2.700,,,,,unknown,vestiyer
+DXF_0052,L2,B.M,unknown,2.123,2.700,,,,,unknown,b.m
+DXF_0053,L2,YATAK ODASI,room,0.608,2.700,,,,,room,yatak odasi
+DXF_0054,L2,7.95 m²,unknown,0.160,2.700,,,,,unknown,7.95 m2
+DXF_0055,L2,,unknown,1.320,2.700,,,,,unknown,
+DXF_0056,L2,KİLER,unknown,2.040,2.700,,,,,unknown,kiler
+DXF_0057,L2,KİLER,unknown,2.041,2.700,,,,,unknown,kiler
+DXF_0058,L2,Ç.M,unknown,1.755,2.700,,,,,unknown,c.m
+DXF_0059,L2,YATAK ODASI,room,0.594,2.700,,,,,room,yatak odasi
+DXF_0060,L2,7.94 m²,unknown,1.479,2.700,,,,,unknown,7.94 m2
+DXF_0061,L2,H.B,unknown,0.293,2.700,,,,,unknown,h.b
+DXF_0062,L2,7 CM DİLATASYON DERZİ,unknown,1.163,2.700,,,,,unknown,7 cm dilatasyon derzi
+DXF_0063,L2,2.46 m²,unknown,0.756,2.700,,,,,unknown,2.46 m2
+DXF_0064,L2,KAT HOLÜ,corridor,0.684,2.700,,,,,corridor,kat holu
+DXF_0065,L2,YATAK ODASI,room,1.122,2.700,,,,,room,yatak odasi
+DXF_0066,L2,2.46 m²,unknown,0.279,2.700,,,,,unknown,2.46 m2
+DXF_0067,L2,6.38 m²,unknown,4.627,2.700,,,,,unknown,6.38 m2
+DXF_0068,L2,B.M,unknown,0.081,2.700,,,,,unknown,b.m
+DXF_0069,L2,SALON+MUTFAK,livingroom,2.564,2.700,,,,livingroom,livingroom,salon+mutfak
+DXF_0070,L2,B.D,unknown,0.181,2.700,,,,,unknown,b.d
+DXF_0071,L2,,unknown,1.172,2.700,,,,,unknown,
+DXF_0072,L2,vestiyer,unknown,1.361,2.700,,,,,unknown,vestiyer
+DXF_0073,L2,B.M,unknown,2.123,2.700,,,,,unknown,b.m
+DXF_0074,L2,YATAK ODASI,room,0.608,2.700,,,,,room,yatak odasi
+DXF_0075,L2,7.95 m²,unknown,0.160,2.700,,,,,unknown,7.95 m2
+DXF_0076,L2,,unknown,1.320,2.700,,,,,unknown,
+DXF_0077,L2,KİLER,unknown,2.040,2.700,,,,,unknown,kiler
+DXF_0078,L2,KİLER,unknown,2.041,2.700,,,,,unknown,kiler
+DXF_0079,L2,Ç.M,unknown,1.755,2.700,,,,,unknown,c.m
+DXF_0080,L2,YATAK ODASI,room,0.594,2.700,,,,,room,yatak odasi
+DXF_0081,L2,7.94 m²,unknown,1.479,2.700,,,,,unknown,7.94 m2
+DXF_0082,L2,H.B,unknown,0.293,2.700,,,,,unknown,h.b
+DXF_0083,L2,7 CM DİLATASYON DERZİ,unknown,1.163,2.700,,,,,unknown,7 cm dilatasyon derzi
+DXF_0084,L2,2.46 m²,unknown,0.756,2.700,,,,,unknown,2.46 m2
+DXF_0085,L2,KAT HOLÜ,corridor,0.684,2.700,,,,,corridor,kat holu
+BBK_502798a2-51f1-46ef-a180-f36ef89ff115,,-1_-1_1_Salon,unknown,19.250,2.660,51.210,123.740,126.400,livingroom,livingroom,1 1 1 salon
+BBK_c3acb6d7-08b2-4a1c-8d5e-7295d18bc9db,,-1_-1_1_Mutfak,kitchen,13.140,2.660,34.960,123.740,126.400,kitchen,kitchen,1 1 1 mutfak
+BBK_ec157a1d-b1e5-4ea2-a2d9-23952bb51e82,,-1_-1_1_Oda,room,8.650,2.660,23.010,123.740,126.400,room,room,1 1 1 oda
+BBK_7dbd5997-fe59-422a-9c1d-e61ea474bb6d,,-1_-1_1_Oda,room,12.120,2.660,32.250,123.740,126.400,room,room,1 1 1 oda
+BBK_49cf3367-abcd-4c30-a12f-bd22c70d93b8,,-1_-1_1_Banyo,bathroom,4.300,2.660,11.440,123.740,126.400,bathroom,bathroom,1 1 1 banyo
+BBK_af751c88-140f-4bdc-b647-977c794a8678,,-1_-1_1_Hol,corridor,6.180,2.660,16.440,123.740,126.400,corridor,corridor,1 1 1 hol
+BBK_6246fc05-5222-42d1-b65e-5053a8524b8a,,-1_-1_2_Oda,room,12.120,2.660,32.250,123.740,126.400,room,room,1 1 2 oda
+BBK_0d6d6d1a-fac7-455e-a3ba-af453d2efdcf,,-1_-1_2_Oda,room,8.650,2.660,23.010,123.740,126.400,room,room,1 1 2 oda
+BBK_7d590a38-423c-4ffa-a57a-c6e24867b081,,-1_-1_2_Mutfak,kitchen,13.140,2.660,34.960,123.740,126.400,kitchen,kitchen,1 1 2 mutfak
+BBK_d313a31a-e238-47da-bb9b-4ac2e3a89676,,-1_-1_2_Hol,corridor,6.180,2.660,16.440,123.740,126.400,corridor,corridor,1 1 2 hol
+BBK_3bfcc5f7-b8c6-4224-a2e9-b48538e6fcc1,,-1_-1_2_Banyo,bathroom,4.300,2.660,11.440,123.740,126.400,bathroom,bathroom,1 1 2 banyo
+BBK_8e9ef2e3-bf2a-4431-84ed-5e84585fa8f4,,-1_-1_2_Salon,unknown,19.250,2.660,51.210,123.740,126.400,livingroom,livingroom,1 1 2 salon
+BBK_56c04e7d-54ad-4283-932e-08b54cfecea4,,-1_-1_3_Salon,unknown,19.250,2.660,51.210,126.540,129.200,livingroom,livingroom,1 1 3 salon
+BBK_7f287b3a-70c2-4c04-8b3d-0c1605f0d9a0,,-1_-1_3_Mutfak,kitchen,13.140,2.660,34.960,126.540,129.200,kitchen,kitchen,1 1 3 mutfak
+BBK_9c6ab9d5-9cf1-4a1c-a811-c112ca65c27f,,-1_-1_3_Oda,room,8.650,2.660,23.010,126.540,129.200,room,room,1 1 3 oda
+BBK_80472e91-89ca-4598-a7b1-e98ad7d21953,,-1_-1_3_Oda,room,12.120,2.660,32.250,126.540,129.200,room,room,1 1 3 oda
+BBK_ea495c28-cffd-4d7b-a5ed-0fb0fa5eb549,,-1_-1_3_Banyo,bathroom,4.300,2.660,11.440,126.540,129.200,bathroom,bathroom,1 1 3 banyo
+BBK_6d1565d6-9c4d-4787-bd50-575f8b34d0df,,-1_-1_3_Hol,corridor,6.180,2.660,16.440,126.540,129.200,corridor,corridor,1 1 3 hol
+BBK_28169eb5-045e-4968-a854-3eb09041e650,,-1_-1_4_Oda,room,12.120,2.660,32.250,126.540,129.200,room,room,1 1 4 oda
+BBK_312f36f3-2123-40ad-b0f4-667e3834a1a6,,-1_-1_4_Oda,room,8.650,2.660,23.010,126.540,129.200,room,room,1 1 4 oda
+BBK_02d29b56-5271-48fe-9fc2-02c99e27253d,,-1_-1_4_Mutfak,kitchen,13.140,2.660,34.960,126.540,129.200,kitchen,kitchen,1 1 4 mutfak
+BBK_d2d447ba-7800-467d-845d-7fca06ce0483,,-1_-1_4_Hol,corridor,6.180,2.660,16.440,126.540,129.200,corridor,corridor,1 1 4 hol
+BBK_faf90e15-72ba-4b26-987f-124f0eece033,,-1_-1_4_Banyo,bathroom,4.300,2.660,11.440,126.540,129.200,bathroom,bathroom,1 1 4 banyo
+BBK_aeaff114-dcc4-48bc-917e-f74b35f01122,,-1_-1_4_Salon,unknown,19.250,2.660,51.210,126.540,129.200,livingroom,livingroom,1 1 4 salon
+BBK_633e45c2-85b3-4796-8ed2-51f403deb7fc,,-1_-1_5_Salon,unknown,19.250,2.660,51.210,129.340,132.000,livingroom,livingroom,1 1 5 salon
+BBK_3c7ac4dd-a44f-429c-8e11-4e562c4921b2,,-1_-1_5_Mutfak,kitchen,13.140,2.660,34.960,129.340,132.000,kitchen,kitchen,1 1 5 mutfak
+BBK_ebad10ae-6a44-4bbc-b3cb-317b355605bd,,-1_-1_5_Oda,room,8.650,2.660,23.010,129.340,132.000,room,room,1 1 5 oda
+BBK_8ecf7f5d-da1b-4591-957b-339f0f37b464,,-1_-1_5_Oda,room,12.120,2.660,32.250,129.340,132.000,room,room,1 1 5 oda
+BBK_492109ef-d558-43ef-a00c-ac9d14567b8a,,-1_-1_5_Banyo,bathroom,4.300,2.660,11.440,129.340,132.000,bathroom,bathroom,1 1 5 banyo
+BBK_d31b92b6-87f2-4f5e-8cc6-1d4d50a034ac,,-1_-1_5_Hol,corridor,6.180,2.660,16.440,129.340,132.000,corridor,corridor,1 1 5 hol
+BBK_8ed75e8e-e620-4156-9951-4076f1e060cb,,-1_-1_6_Oda,room,12.120,2.660,32.250,129.340,132.000,room,room,1 1 6 oda
+BBK_701d1f10-c54b-47ae-8127-bd61e50987f4,,-1_-1_6_Oda,room,8.650,2.660,23.010,129.340,132.000,room,room,1 1 6 oda
+BBK_ff26724e-4bd1-4eb8-acff-b07beafae679,,-1_-1_6_Mutfak,kitchen,13.140,2.660,34.960,129.340,132.000,kitchen,kitchen,1 1 6 mutfak
+BBK_60d40365-3d99-430b-a05c-1f6ecfeac211,,-1_-1_6_Hol,corridor,6.180,2.660,16.440,129.340,132.000,corridor,corridor,1 1 6 hol
+BBK_6b224c62-41aa-46a8-b04a-d53112ec0c5e,,-1_-1_6_Banyo,bathroom,4.300,2.660,11.440,129.340,132.000,bathroom,bathroom,1 1 6 banyo
+BBK_4d7e6b1e-8271-4858-8205-0d43a2aca3cf,,-1_-1_6_Salon,unknown,19.250,2.660,51.210,129.340,132.000,livingroom,livingroom,1 1 6 salon
+OA_df561466-9169-449b-985c-45d7d6fb9c12,,Merdiven_Ortak Alan,stair,5.980,2.660,,123.740,126.400,common_area,stair,merdiven ortak alan
+OA_f0816bd6-4f82-40c6-9eeb-a8b571cf2b79,,Hol_Ortak Alan,corridor,10.475,2.660,,123.740,126.400,corridor,corridor,hol ortak alan
+OA_da554c38-37c3-488e-8ba1-50e5fc96c3eb,,İç Mekan Asansör_Ortak Alan,unknown,5.285,2.660,,123.740,126.400,elevator,elevator,ic mekan asansor ortak alan
+OA_cf4afe89-3f92-4671-8c4e-6ce0af16766b,,Merdiven_Ortak Alan,stair,5.980,2.660,,126.540,129.200,common_area,stair,merdiven ortak alan
+OA_d0711a38-6cd5-4033-a098-c2230c727ae9,,Hol_Ortak Alan,corridor,10.475,2.660,,126.540,129.200,corridor,corridor,hol ortak alan
+OA_ea1aed0a-2249-4d53-8c1f-e42f4782fcfc,,İç Mekan Asansör_Ortak Alan,unknown,5.285,2.660,,126.540,129.200,elevator,elevator,ic mekan asansor ortak alan
+OA_37b7029a-ce1e-43a8-8ab6-e4027dfbef82,,Merdiven_Ortak Alan,stair,5.980,2.660,,129.340,132.000,common_area,stair,merdiven ortak alan
+OA_fe858a7b-3573-4a21-a3f7-884b7a83ff49,,Hol_Ortak Alan,corridor,10.475,2.660,,129.340,132.000,corridor,corridor,hol ortak alan
+OA_bf164ba0-5e09-4ee0-a428-d8fa60d78844,,İç Mekan Asansör_Ortak Alan,unknown,5.285,2.660,,129.340,132.000,elevator,elevator,ic mekan asansor ortak alan
+OA_1636c845-6167-43c5-abc6-91dabf39be60,,Merdiven_Ortak Alan,stair,18.202,3.600,,132.140,135.740,common_area,stair,merdiven ortak alan
+BBK_b88740ba-db17-4d81-bebf-4ab8032d2c0c,,-1_-1_1_Salon,unknown,15.450,2.680,41.400,74.360,77.040,livingroom,livingroom,1 1 1 salon
+BBK_59fec29f-265f-491d-887c-d9565526deb2,,-1_-1_1_Banyo,bathroom,5.300,2.680,14.190,74.360,77.040,bathroom,bathroom,1 1 1 banyo
+BBK_430a8339-d916-4035-9784-587c79c95033,,-1_-1_1_Hol,corridor,4.930,2.680,13.210,74.360,77.040,corridor,corridor,1 1 1 hol
+BBK_6f7ef484-81b1-491c-b3f5-7f533471afb3,,-1_-1_1_Oda,room,9.130,2.680,24.460,74.360,77.040,room,room,1 1 1 oda
+BBK_2f07fb2c-19b1-4013-bdef-6dfac8791448,,-1_-1_1_Oda,room,9.030,2.680,24.210,74.360,77.040,room,room,1 1 1 oda
+BBK_2b80038b-0385-43e9-88cf-ba4d431db98f,,-1_-1_2_Oda,room,9.200,2.680,24.650,74.360,77.040,room,room,1 1 2 oda
+BBK_c150f091-e758-4c7f-8ef6-c2c89a90b791,,-1_-1_2_Oda,room,9.330,2.680,25.000,74.360,77.040,room,room,1 1 2 oda
+BBK_22934f96-7b90-45eb-9500-78b9c4060d5b,,-1_-1_2_Salon,unknown,16.080,2.680,43.090,74.360,77.040,livingroom,livingroom,1 1 2 salon
+BBK_7423c821-828e-41b8-83aa-f84fa76eb006,,-1_-1_2_Banyo,bathroom,5.500,2.680,14.730,74.360,77.040,bathroom,bathroom,1 1 2 banyo
+BBK_5c1c02a1-7b69-4b33-ab0c-361d8f6eb27a,,-1_-1_2_Hol,corridor,5.770,2.680,15.220,74.360,77.040,corridor,corridor,1 1 2 hol
+BBK_d9ded9dd-8abd-4e92-9081-03d6b6dd73f1,,-1_-1_3_Salon,unknown,17.300,2.680,46.370,74.360,77.040,livingroom,livingroom,1 1 3 salon
+BBK_3ccc1b55-4129-4825-8c40-5601d8846ea0,,-1_-1_3_Oda,room,9.000,2.680,24.110,74.360,77.040,room,room,1 1 3 oda
+BBK_eb1f7b6e-70c8-4ac8-97b3-cb848cdfc1a2,,-1_-1_3_Oda,room,9.080,2.680,24.420,74.360,77.040,room,room,1 1 3 oda
+BBK_71338df4-3e0b-4542-82b1-bf8286dda889,,-1_-1_3_Banyo,bathroom,5.280,2.680,14.150,74.360,77.040,bathroom,bathroom,1 1 3 banyo
+BBK_148b4915-00cf-4c59-9bbc-1473e59af8bd,,-1_-1_4_Salon,unknown,15.370,2.680,41.200,74.360,77.040,livingroom,livingroom,1 1 4 salon
+BBK_bbeab1e7-7a1b-43b9-8ab7-849edd954d2a,,-1_-1_4_Banyo,bathroom,5.660,2.680,15.170,74.360,77.040,bathroom,bathroom,1 1 4 banyo
+BBK_12d1894c-d884-4042-ab89-379842144fcd,,-1_-1_4_Oda,room,9.080,2.680,24.350,74.360,77.040,room,room,1 1 4 oda
+BBK_58e28505-cb4c-445c-b8d9-602aca9594de,,-1_-1_5_Salon,unknown,15.270,2.680,40.930,77.240,79.920,livingroom,livingroom,1 1 5 salon
+BBK_3b6ded38-8c6e-4364-b3e2-0573cbe1a970,,-1_-1_5_Banyo,bathroom,5.300,2.680,14.190,77.240,79.920,bathroom,bathroom,1 1 5 banyo
+BBK_6eb6b89e-bd7b-433a-80eb-44527c2af057,,-1_-1_5_Hol,corridor,4.930,2.680,13.210,77.240,79.920,corridor,corridor,1 1 5 hol
+BBK_0da2f996-114b-479b-9a30-1d9900779617,,-1_-1_5_Oda,room,9.070,2.680,24.320,77.240,79.920,room,room,1 1 5 oda
+BBK_b5111026-57d2-4463-96da-52b039fb6b11,,-1_-1_5_Oda,room,9.140,2.680,24.490,77.240,79.920,room,room,1 1 5 oda
+BBK_4e18f689-4d9f-4768-baa0-8bc197a8c7be,,-1_-1_5_Kiler,unknown,2.320,2.680,6.090,77.240,79.920,,unknown,1 1 5 kiler
+BBK_79e11e01-3131-46f5-b55a-64b658fc79b0,,-1_-1_6_Oda,room,9.120,2.680,24.360,77.240,79.920,room,room,1 1 6 oda
+BBK_614c9950-8bfc-4c41-b14d-3b6e2a597826,,-1_-1_6_Oda,room,9.250,2.680,24.790,77.240,79.920,room,room,1 1 6 oda
+BBK_1f868095-5325-4ee9-992e-b705759778cd,,-1_-1_6_Salon,unknown,16.030,2.680,42.960,77.240,79.920,livingroom,livingroom,1 1 6 salon
+BBK_c1f3fe74-0957-4349-b4f9-84d799bcda50,,-1_-1_6_Banyo,bathroom,5.500,2.680,14.730,77.240,79.920,bathroom,bathroom,1 1 6 banyo
+BBK_c6b871e7-8f01-45b3-b644-e3c070051846,,-1_-1_6_Hol,corridor,5.670,2.680,15.220,77.240,79.920,corridor,corridor,1 1 6 hol
+BBK_08bc4470-e3dc-4940-a0f3-812495660515,,-1_-1_7_Salon,unknown,15.430,2.680,41.340,77.240,79.920,livingroom,livingroom,1 1 7 salon
+BBK_944832f5-ddf7-407e-9b36-c91575e5b709,,-1_-1_7_Oda,room,9.120,2.680,24.440,77.240,79.920,room,room,1 1 7 oda
+BBK_46cd7d69-2238-4b19-8343-d5c87807109f,,-1_-1_7_Oda,room,9.070,2.680,24.420,77.240,79.920,room,room,1 1 7 oda
+BBK_161db934-d0ad-4f02-a8be-9c9971210ffd,,-1_-1_7_Banyo,bathroom,5.280,2.680,14.150,77.240,79.920,bathroom,bathroom,1 1 7 banyo
+BBK_b08e69c5-ce38-4140-aa5f-bfa0b7f751fe,,-1_-1_7_Hol,corridor,4.440,2.680,11.900,77.240,79.920,corridor,corridor,1 1 7 hol
+BBK_b9676feb-206e-4cbe-a7e9-9da6871e2035,,-1_-1_8_Oda,room,9.530,2.680,25.480,77.240,79.920,room,room,1 1 8 oda
+BBK_be373a12-c072-447a-a594-6591a5f2e835,,-1_-1_8_Salon,unknown,15.460,2.680,41.440,77.240,79.920,livingroom,livingroom,1 1 8 salon
+BBK_80dd56d8-eaa5-4c68-82f5-731cf903bf2a,,-1_-1_8_Hol,corridor,7.860,2.680,20.830,77.240,79.920,corridor,corridor,1 1 8 hol
+BBK_066e1b85-d07e-4c1a-bd04-90308922cfc7,,-1_-1_8_Oda,room,10.150,2.680,27.210,77.240,79.920,room,room,1 1 8 oda
+BBK_2491f207-6ac4-49fa-9498-b7108352395d,,-1_-1_8_Banyo,bathroom,5.400,2.680,14.480,77.240,79.920,bathroom,bathroom,1 1 8 banyo
+BBK_ba2f7c89-bea2-4f68-81fe-34bfe0298f49,,-1_-1_9_Salon,unknown,15.270,2.680,40.930,80.120,82.800,livingroom,livingroom,1 1 9 salon
+BBK_c475db90-5e29-4418-8834-d0ddb55ceb68,,-1_-1_9_Banyo,bathroom,5.300,2.680,14.190,80.120,82.800,bathroom,bathroom,1 1 9 banyo
+BBK_74bb5828-82a2-47c2-9d58-b01e74e4f5b7,,-1_-1_9_Hol,corridor,4.930,2.680,13.210,80.120,82.800,corridor,corridor,1 1 9 hol
+BBK_487ed222-222e-4481-988e-c34211ca4b38,,-1_-1_9_Oda,room,9.070,2.680,24.320,80.120,82.800,room,room,1 1 9 oda
+BBK_b3488aa9-4960-4a5a-856e-b049140faf57,,-1_-1_9_Oda,room,9.140,2.680,24.490,80.120,82.800,room,room,1 1 9 oda
+BBK_e1cf6f93-9487-42ea-8d60-9a6b08915f67,,-1_-1_9_Kiler,unknown,2.320,2.680,6.090,80.120,82.800,,unknown,1 1 9 kiler
+BBK_1d8c6502-7eb0-489b-9137-2d5f4244f892,,-1_-1_10_Oda,room,9.120,2.680,24.360,80.120,82.800,room,room,1 1 10 oda
+BBK_260266df-c448-40a9-a7fc-fcefdcc34f96,,-1_-1_10_Oda,room,9.250,2.680,24.790,80.120,82.800,room,room,1 1 10 oda
+BBK_13a2ab66-4cde-42aa-b6bd-73f4c540e534,,-1_-1_10_Salon,unknown,16.030,2.680,42.960,80.120,82.800,livingroom,livingroom,1 1 10 salon
+BBK_42792add-d9fa-4ff0-8337-3b1de64737de,,-1_-1_10_Banyo,bathroom,5.500,2.680,14.730,80.120,82.800,bathroom,bathroom,1 1 10 banyo
+BBK_1979c821-5c4b-4644-a626-d11f3b61a88a,,-1_-1_10_Hol,corridor,5.670,2.680,15.220,80.120,82.800,corridor,corridor,1 1 10 hol
+BBK_7d56d174-122f-4e6f-a9fa-9ff734370ba5,,-1_-1_11_Salon,unknown,15.430,2.680,41.340,80.120,82.800,livingroom,livingroom,1 1 11 salon
+BBK_a40115bc-8c23-4e23-a736-7e0ad8f13252,,-1_-1_11_Oda,room,9.120,2.680,24.440,80.120,82.800,room,room,1 1 11 oda
+BBK_5c0d4817-1a4c-49f2-9b7f-65b6da4ddc12,,-1_-1_11_Oda,room,9.070,2.680,24.420,80.120,82.800,room,room,1 1 11 oda
+BBK_9d11e9fa-b4a3-411f-9795-55657be219c2,,-1_-1_11_Banyo,bathroom,5.280,2.680,14.150,80.120,82.800,bathroom,bathroom,1 1 11 banyo
+BBK_56e55da2-33d7-41a6-a61f-3630cd61636c,,-1_-1_11_Hol,corridor,4.440,2.680,11.900,80.120,82.800,corridor,corridor,1 1 11 hol
+BBK_cb8c1319-b062-44f9-817b-ff7ad59d28a4,,-1_-1_12_Oda,room,9.530,2.680,25.480,80.120,82.800,room,room,1 1 12 oda
+BBK_72ae27ad-ee53-4e60-895a-b3ebd2817f2d,,-1_-1_12_Salon,unknown,15.460,2.680,41.440,80.120,82.800,livingroom,livingroom,1 1 12 salon
+BBK_6fbe3ddf-6a9d-4d29-997b-350813b5b4ad,,-1_-1_12_Hol,corridor,7.860,2.680,20.830,80.120,82.800,corridor,corridor,1 1 12 hol
+BBK_0d87f611-0434-4cfa-881b-b64bcab5ff8d,,-1_-1_12_Oda,room,10.150,2.680,27.210,80.120,82.800,room,room,1 1 12 oda
+BBK_ef455049-4b0d-404b-8ce7-5db02994661b,,-1_-1_12_Banyo,bathroom,5.400,2.680,14.480,80.120,82.800,bathroom,bathroom,1 1 12 banyo
+OA_fca386fd-e4e7-4b51-8ed8-9f74c92da7b8,,Merdiven_Ortak Alan,stair,6.885,2.680,,74.360,77.040,common_area,stair,merdiven ortak alan
+OA_c5c9a44b-7374-429f-9a69-b179aca8004c,,Hol_Ortak Alan,corridor,14.990,2.680,,74.360,77.040,corridor,corridor,hol ortak alan
+OA_fff8a72a-4b86-4579-95cf-730f4325abb6,,İç Mekan Asansör_Ortak Alan,unknown,5.211,2.680,,74.360,77.040,elevator,elevator,ic mekan asansor ortak alan
+OA_006d9c7c-0df0-42a1-8caf-0461b6156535,,Merdiven_Ortak Alan,stair,6.885,2.680,,77.240,79.920,common_area,stair,merdiven ortak alan
+OA_64d8d91e-2e18-4d38-9653-34bf48871c33,,İç Mekan Asansör_Ortak Alan,unknown,5.211,2.680,,77.240,79.920,elevator,elevator,ic mekan asansor ortak alan
+OA_54becc70-b2cf-423e-a37f-858be1708ba6,,Hol_Ortak Alan,corridor,16.273,2.680,,77.240,79.920,corridor,corridor,hol ortak alan
+OA_de428db7-197b-49e8-bd44-86d37b2bca49,,Merdiven_Ortak Alan,stair,6.885,2.680,,80.120,82.800,common_area,stair,merdiven ortak alan
+OA_c92437a0-4570-48ef-ba00-27f6efb06cf2,,İç Mekan Asansör_Ortak Alan,unknown,5.211,2.680,,80.120,82.800,elevator,elevator,ic mekan asansor ortak alan
+OA_ab63ef93-2041-4265-898c-dc0a80b88373,,Hol_Ortak Alan,corridor,16.273,2.680,,80.120,82.800,corridor,corridor,hol ortak alan
+OA_584f4272-8d05-4d88-b933-94070af858fc,,Merdiven_Ortak Alan,stair,30.539,3.900,,83.000,86.900,common_area,stair,merdiven ortak alan
+BBK_7d5a5ea4-1532-47b9-94e3-834992c5b6e8,,-1_-1_1_Mutfak,kitchen,11.270,2.600,29.300,105.730,108.330,kitchen,kitchen,1 1 1 mutfak
+BBK_967a3d9c-cb8f-42fe-a29c-ffff1f1c16e1,,-1_-1_1_Oda,room,12.700,2.600,33.010,105.730,108.330,room,room,1 1 1 oda
+BBK_0039fb9e-3548-4357-a56a-05f4b36638b4,,-1_-1_1_Banyo,bathroom,5.210,2.600,13.540,105.730,108.330,bathroom,bathroom,1 1 1 banyo
+BBK_2a802c25-11c4-41a8-8d11-767a43ae3cf3,,-1_-1_1_Hol,corridor,7.800,2.600,20.280,105.730,108.330,corridor,corridor,1 1 1 hol
+BBK_560d65d8-3998-4ce6-a2f1-9e62e8f28c3e,,-1_-1_1_Oda,room,9.200,2.600,23.850,105.730,108.330,room,room,1 1 1 oda
+BBK_1cad6e38-01f7-4a56-9743-29fe0a5510a5,,-1_-1_1_Salon,unknown,19.160,2.600,49.820,105.730,108.330,livingroom,livingroom,1 1 1 salon
+BBK_4d722aac-f067-41f8-be11-4667bcdfdcc0,,-1_-1_2_Mutfak,kitchen,11.270,2.600,29.300,105.730,108.330,kitchen,kitchen,1 1 2 mutfak
+BBK_aa371099-78b8-4397-9726-532c20f63cd7,,-1_-1_2_Oda,room,12.690,2.600,33.010,105.730,108.330,room,room,1 1 2 oda
+BBK_8e933f35-b725-4bfc-8110-b08a60a24fa5,,-1_-1_2_Banyo,bathroom,5.210,2.600,13.540,105.730,108.330,bathroom,bathroom,1 1 2 banyo
+BBK_d2d139de-e445-44ee-962d-9fdbed33a23e,,-1_-1_2_Hol,corridor,7.800,2.600,20.280,105.730,108.330,corridor,corridor,1 1 2 hol
+BBK_1c23ac3e-f71e-484b-aaaf-73bfa48bce2c,,-1_-1_2_Oda,room,9.200,2.600,23.850,105.730,108.330,room,room,1 1 2 oda
+BBK_71e42a26-7a81-46ff-98a7-8adb14ae4608,,-1_-1_2_Salon,unknown,19.210,2.600,49.950,105.730,108.330,livingroom,livingroom,1 1 2 salon
+BBK_dfaf0497-baec-4bbb-ba5d-1a3cb70d97c5,,-1_-1_3_Oda,room,12.690,2.600,32.990,108.530,111.130,room,room,1 1 3 oda
+BBK_a30c1f25-8f25-4c49-b4d7-a2af3f9cb388,,-1_-1_3_Mutfak,kitchen,11.270,2.600,29.310,108.530,111.130,kitchen,kitchen,1 1 3 mutfak
+BBK_27f64357-2c8a-4971-b354-994fe2a60055,,-1_-1_3_Banyo,bathroom,3.490,2.600,9.070,108.530,111.130,bathroom,bathroom,1 1 3 banyo
+BBK_ef011a4a-98d6-40ec-b1a8-658dfd32e998,,-1_-1_3_Hol,corridor,7.820,2.600,20.330,108.530,111.130,corridor,corridor,1 1 3 hol
+BBK_773e8c73-37ff-44bd-a102-649a4e16d7f2,,-1_-1_3_Oda,room,14.630,2.600,38.050,108.530,111.130,room,room,1 1 3 oda
+BBK_a3389add-fcbc-4dd6-9d87-f36060c76fc4,,-1_-1_3_Salon,unknown,19.140,2.600,49.770,108.530,111.130,livingroom,livingroom,1 1 3 salon
+BBK_63e7fad5-8f9c-45d9-a1e7-00249bba06e8,,-1_-1_4_Oda,room,12.690,2.600,32.990,108.530,111.130,room,room,1 1 4 oda
+BBK_25e424a1-66be-477e-9866-1b4f9dc174b6,,-1_-1_4_Mutfak,kitchen,11.270,2.600,29.300,108.530,111.130,kitchen,kitchen,1 1 4 mutfak
+BBK_3838f4dc-5394-4595-b31c-414ce4a60dba,,-1_-1_4_Banyo,bathroom,3.490,2.600,9.070,108.530,111.130,bathroom,bathroom,1 1 4 banyo
+BBK_d1ce78dc-f8ed-4079-8ace-47e1fba37e47,,-1_-1_4_Banyo,bathroom,5.210,2.600,13.560,108.530,111.130,bathroom,bathroom,1 1 4 banyo
+BBK_7df1347a-91b3-4665-8963-f89496bfc9ca,,-1_-1_4_Hol,corridor,7.820,2.600,20.330,108.530,111.130,corridor,corridor,1 1 4 hol
+BBK_8b297d50-ee4a-4248-9a06-9497a4a4512b,,-1_-1_4_Oda,room,9.200,2.600,23.910,108.530,111.130,room,room,1 1 4 oda
+BBK_eb5b14f4-1bad-40b5-a2c2-f871279fd14c,,-1_-1_4_Salon,unknown,19.190,2.600,49.890,108.530,111.130,livingroom,livingroom,1 1 4 salon
+BBK_172368a6-cc2e-463b-8147-295714afa276,,-1_-1_5_Oda,room,12.690,2.600,32.990,111.330,113.930,room,room,1 1 5 oda
+BBK_88639596-7550-4b21-9201-07bed44b3036,,-1_-1_5_Mutfak,kitchen,11.270,2.600,29.310,111.330,113.930,kitchen,kitchen,1 1 5 mutfak
+BBK_aa490232-a491-498a-9278-8186eeb61535,,-1_-1_5_Banyo,bathroom,3.490,2.600,9.070,111.330,113.930,bathroom,bathroom,1 1 5 banyo
+BBK_b579979e-3bb6-4b36-866d-0a9ffd55174e,,-1_-1_5_Hol,corridor,7.820,2.600,20.330,111.330,113.930,corridor,corridor,1 1 5 hol
+BBK_34585f24-72ba-41c7-a408-821ed1d3bba6,,-1_-1_5_Oda,room,14.630,2.600,38.050,111.330,113.930,room,room,1 1 5 oda
+BBK_0d164727-95df-4e4d-899a-ef4ad4226635,,-1_-1_5_Salon,unknown,19.140,2.600,49.770,111.330,113.930,livingroom,livingroom,1 1 5 salon
+BBK_a629072f-f42a-4f2c-9214-f0e2614cb35b,,-1_-1_6_Oda,room,12.690,2.600,32.990,111.330,113.930,room,room,1 1 6 oda
+BBK_4b9cb65b-2117-49dc-8605-15891cd2dd6d,,-1_-1_6_Mutfak,kitchen,11.270,2.600,29.300,111.330,113.930,kitchen,kitchen,1 1 6 mutfak
+BBK_3d08595f-b54d-4236-8a13-fa4faf17f110,,-1_-1_6_Banyo,bathroom,3.490,2.600,9.070,111.330,113.930,bathroom,bathroom,1 1 6 banyo
+BBK_a10bac98-d959-4eef-a24e-9eb12c805e08,,-1_-1_6_Banyo,bathroom,5.210,2.600,13.560,111.330,113.930,bathroom,bathroom,1 1 6 banyo
+BBK_873fa201-82ed-40dc-a7e2-7117cd6e465f,,-1_-1_6_Hol,corridor,7.820,2.600,20.330,111.330,113.930,corridor,corridor,1 1 6 hol
+BBK_62ce2e1e-65f2-46e1-9eb2-8ba1bf3c18b6,,-1_-1_6_Oda,room,9.200,2.600,23.910,111.330,113.930,room,room,1 1 6 oda
+BBK_b41f404c-d0a7-46b4-8c40-21a6c6c49961,,-1_-1_6_Salon,unknown,19.190,2.600,49.890,111.330,113.930,livingroom,livingroom,1 1 6 salon
+OA_d57e78cf-4296-4add-9b42-c0aac583e7c1,,İç Mekan Asansör_Ortak Alan,unknown,4.182,2.600,,105.730,108.330,elevator,elevator,ic mekan asansor ortak alan
+OA_01cb123e-3b08-4531-a7c6-1e7f995b94c0,,Merdiven_Ortak Alan,stair,10.439,2.600,,105.730,108.330,common_area,stair,merdiven ortak alan
+OA_6f5ab8b4-12c4-4a9e-9c79-80f4df3d34fb,,İç Mekan Asansör_Ortak Alan,unknown,4.178,2.600,,108.530,111.130,elevator,elevator,ic mekan asansor ortak alan
+OA_ae91d992-4651-4754-b6eb-2e804908f83b,,Merdiven_Ortak Alan,stair,10.440,2.600,,108.530,111.130,common_area,stair,merdiven ortak alan
+OA_5173f06d-0619-4a92-a72b-b32fedcb31c9,,İç Mekan Asansör_Ortak Alan,unknown,4.178,2.600,,111.330,113.930,elevator,elevator,ic mekan asansor ortak alan
+OA_505a6a10-41f1-4973-8d99-71eec7abf0fa,,Merdiven_Ortak Alan,stair,10.440,2.600,,111.330,113.930,common_area,stair,merdiven ortak alan
+OA_18584b5e-2ef1-416e-9447-a800e054c1db,,Merdiven_Ortak Alan,stair,26.992,2.800,,114.030,116.830,common_area,stair,merdiven ortak alan

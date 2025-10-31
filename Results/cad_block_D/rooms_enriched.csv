@@ -1,0 +1,86 @@
+room_id,level,name,type,area_m2,height_m,volume_m3,floor_z,ceiling_z,type_inferred,type_final,name_normalized
+DXF_0001,L2,YATAK ODASI,room,1.122,2.700,,,,,room,yatak odasi
+DXF_0002,L2,2.46 m²,unknown,0.279,2.700,,,,,unknown,2.46 m2
+DXF_0003,L2,6.38 m²,unknown,4.627,2.700,,,,,unknown,6.38 m2
+DXF_0004,L2,B.M,unknown,0.081,2.700,,,,,unknown,b.m
+DXF_0005,L2,SALON+MUTFAK,livingroom,2.564,2.700,,,,livingroom,livingroom,salon+mutfak
+DXF_0006,L2,B.D,unknown,0.181,2.700,,,,,unknown,b.d
+DXF_0007,L2,,unknown,1.172,2.700,,,,,unknown,
+DXF_0008,L2,vestiyer,unknown,1.361,2.700,,,,,unknown,vestiyer
+DXF_0009,L2,B.M,unknown,2.123,2.700,,,,,unknown,b.m
+DXF_0010,L2,YATAK ODASI,room,0.608,2.700,,,,,room,yatak odasi
+DXF_0011,L2,7.95 m²,unknown,0.160,2.700,,,,,unknown,7.95 m2
+DXF_0012,L2,,unknown,1.320,2.700,,,,,unknown,
+DXF_0013,L2,KİLER,unknown,2.040,2.700,,,,,unknown,kiler
+DXF_0014,L2,KİLER,unknown,2.041,2.700,,,,,unknown,kiler
+DXF_0015,L2,Ç.M,unknown,1.755,2.700,,,,,unknown,c.m
+DXF_0016,L2,YATAK ODASI,room,0.594,2.700,,,,,room,yatak odasi
+DXF_0017,L2,7.94 m²,unknown,1.479,2.700,,,,,unknown,7.94 m2
+DXF_0018,L2,H.B,unknown,0.293,2.700,,,,,unknown,h.b
+DXF_0019,L2,7 CM DİLATASYON DERZİ,unknown,1.163,2.700,,,,,unknown,7 cm dilatasyon derzi
+DXF_0020,L2,2.46 m²,unknown,0.756,2.700,,,,,unknown,2.46 m2
+DXF_0021,L2,KAT HOLÜ,corridor,0.684,2.700,,,,,corridor,kat holu
+DXF_0022,L2,YATAK ODASI,room,1.122,2.700,,,,,room,yatak odasi
+DXF_0023,L2,2.46 m²,unknown,0.279,2.700,,,,,unknown,2.46 m2
+DXF_0024,L2,6.38 m²,unknown,4.627,2.700,,,,,unknown,6.38 m2
+DXF_0025,L2,B.M,unknown,0.081,2.700,,,,,unknown,b.m
+DXF_0026,L2,SALON+MUTFAK,livingroom,2.564,2.700,,,,livingroom,livingroom,salon+mutfak
+DXF_0027,L2,B.D,unknown,0.181,2.700,,,,,unknown,b.d
+DXF_0028,L2,,unknown,1.172,2.700,,,,,unknown,
+DXF_0029,L2,vestiyer,unknown,1.361,2.700,,,,,unknown,vestiyer
+DXF_0030,L2,B.M,unknown,2.123,2.700,,,,,unknown,b.m
+DXF_0031,L2,Duvar: plastik boya,unknown,2.348,2.700,,,,,unknown,duvar: plastik boya
+DXF_0032,L2,YATAK ODASI,room,0.608,2.700,,,,,room,yatak odasi
+DXF_0033,L2,7.95 m²,unknown,0.160,2.700,,,,,unknown,7.95 m2
+DXF_0034,L2,,unknown,1.320,2.700,,,,,unknown,
+DXF_0035,L2,KİLER,unknown,2.040,2.700,,,,,unknown,kiler
+DXF_0036,L2,KİLER,unknown,2.041,2.700,,,,,unknown,kiler
+DXF_0037,L2,Ç.M,unknown,1.755,2.700,,,,,unknown,c.m
+DXF_0038,L2,YATAK ODASI,room,0.594,2.700,,,,,room,yatak odasi
+DXF_0039,L2,7.94 m²,unknown,1.479,2.700,,,,,unknown,7.94 m2
+DXF_0040,L2,H.B,unknown,0.293,2.700,,,,,unknown,h.b
+DXF_0041,L2,7 CM DİLATASYON DERZİ,unknown,1.163,2.700,,,,,unknown,7 cm dilatasyon derzi
+DXF_0042,L2,2.46 m²,unknown,0.756,2.700,,,,,unknown,2.46 m2
+DXF_0043,L2,KAT HOLÜ,corridor,0.684,2.700,,,,,corridor,kat holu
+DXF_0044,L2,YATAK ODASI,room,1.122,2.700,,,,,room,yatak odasi
+DXF_0045,L2,2.46 m²,unknown,0.279,2.700,,,,,unknown,2.46 m2
+DXF_0046,L2,6.38 m²,unknown,4.627,2.700,,,,,unknown,6.38 m2
+DXF_0047,L2,B.M,unknown,0.081,2.700,,,,,unknown,b.m
+DXF_0048,L2,SALON+MUTFAK,livingroom,2.564,2.700,,,,livingroom,livingroom,salon+mutfak
+DXF_0049,L2,B.D,unknown,0.181,2.700,,,,,unknown,b.d
+DXF_0050,L2,,unknown,1.172,2.700,,,,,unknown,
+DXF_0051,L2,vestiyer,unknown,1.361,2.700,,,,,unknown,vestiyer
+DXF_0052,L2,B.M,unknown,2.123,2.700,,,,,unknown,b.m
+DXF_0053,L2,YATAK ODASI,room,0.608,2.700,,,,,room,yatak odasi
+DXF_0054,L2,7.95 m²,unknown,0.160,2.700,,,,,unknown,7.95 m2
+DXF_0055,L2,,unknown,1.320,2.700,,,,,unknown,
+DXF_0056,L2,KİLER,unknown,2.040,2.700,,,,,unknown,kiler
+DXF_0057,L2,KİLER,unknown,2.041,2.700,,,,,unknown,kiler
+DXF_0058,L2,Ç.M,unknown,1.755,2.700,,,,,unknown,c.m
+DXF_0059,L2,YATAK ODASI,room,0.594,2.700,,,,,room,yatak odasi
+DXF_0060,L2,7.94 m²,unknown,1.479,2.700,,,,,unknown,7.94 m2
+DXF_0061,L2,H.B,unknown,0.293,2.700,,,,,unknown,h.b
+DXF_0062,L2,7 CM DİLATASYON DERZİ,unknown,1.163,2.700,,,,,unknown,7 cm dilatasyon derzi
+DXF_0063,L2,2.46 m²,unknown,0.756,2.700,,,,,unknown,2.46 m2
+DXF_0064,L2,KAT HOLÜ,corridor,0.684,2.700,,,,,corridor,kat holu
+DXF_0065,L2,YATAK ODASI,room,1.122,2.700,,,,,room,yatak odasi
+DXF_0066,L2,2.46 m²,unknown,0.279,2.700,,,,,unknown,2.46 m2
+DXF_0067,L2,6.38 m²,unknown,4.627,2.700,,,,,unknown,6.38 m2
+DXF_0068,L2,B.M,unknown,0.081,2.700,,,,,unknown,b.m
+DXF_0069,L2,SALON+MUTFAK,livingroom,2.564,2.700,,,,livingroom,livingroom,salon+mutfak
+DXF_0070,L2,B.D,unknown,0.181,2.700,,,,,unknown,b.d
+DXF_0071,L2,,unknown,1.172,2.700,,,,,unknown,
+DXF_0072,L2,vestiyer,unknown,1.361,2.700,,,,,unknown,vestiyer
+DXF_0073,L2,B.M,unknown,2.123,2.700,,,,,unknown,b.m
+DXF_0074,L2,YATAK ODASI,room,0.608,2.700,,,,,room,yatak odasi
+DXF_0075,L2,7.95 m²,unknown,0.160,2.700,,,,,unknown,7.95 m2
+DXF_0076,L2,,unknown,1.320,2.700,,,,,unknown,
+DXF_0077,L2,KİLER,unknown,2.040,2.700,,,,,unknown,kiler
+DXF_0078,L2,KİLER,unknown,2.041,2.700,,,,,unknown,kiler
+DXF_0079,L2,Ç.M,unknown,1.755,2.700,,,,,unknown,c.m
+DXF_0080,L2,YATAK ODASI,room,0.594,2.700,,,,,room,yatak odasi
+DXF_0081,L2,7.94 m²,unknown,1.479,2.700,,,,,unknown,7.94 m2
+DXF_0082,L2,H.B,unknown,0.293,2.700,,,,,unknown,h.b
+DXF_0083,L2,7 CM DİLATASYON DERZİ,unknown,1.163,2.700,,,,,unknown,7 cm dilatasyon derzi
+DXF_0084,L2,2.46 m²,unknown,0.756,2.700,,,,,unknown,2.46 m2
+DXF_0085,L2,KAT HOLÜ,corridor,0.684,2.700,,,,,corridor,kat holu
